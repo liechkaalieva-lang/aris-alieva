@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО «Арис» — Аренда и управление коммерческой недвижимостью</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <link href="style.css" rel="stylesheet" type="text/css"/>
+</head>
+<body>
+
+    <div class="ambient-bg">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <div class="marquee-bar">
+        <div class="marquee-track">
+            <span>❄️ Зимнее спецпредложение ООО «Арис»: арендные каникулы до 30 дней при заключении договора до конца месяца</span>
+            <span>•</span>
+            <span>🏢 Свободные офисные и торговые площади от 45 м² без комиссии посредников</span>
+            <span>•</span>
+            <span>🛡️ Работаем на рынке недвижимости с 1995 года • Прямой собственник</span>
+            <span>•</span>
+            <span>❄️ Зимнее спецпредложение ООО «Арис»: арендные каникулы до 30 дней при заключении договора до конца месяца</span>
+            <span>•</span>
+            <span>🏢 Свободные офисные и торговые площади от 45 м² без комиссии посредников</span>
+            <span>•</span>
+            <span>🛡️ Работаем на рынке недвижимости с 1995 года • Прямой собственник</span>
+        </div>
+    </div>
+
+    <div class="top-bar">
+        <div class="wrapper top-bar-inner">
+            <div class="status-badge"><span class="pulse-dot"></span>ООО «Арис» • Работаем с 1995 года</div>
+            <div class="top-links">
+                <a href="#calculator">Калькулятор аренды</a>
+                <a href="#location">Карта и реквизиты</a>
+                <a href="#" onclick="openModal('Заказ обратного звонка'); return false;">Заказать звонок</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+	<header class="glass-header">
+        <div class="wrapper header-inner">
+            <a href="#" class="logo-link">
+                <div class="logo-mark">А</div>
+                <div class="logo-text">
+                    <span class="logo-title">АРИС</span>
+                    <span class="logo-subtitle">недвижимость</span>
+                </div>
+            </a>
+            <nav class="main-nav">
+                <a href="#" class="nav-item active">Главная</a>
+                <a href="#catalog" class="nav-item">Помещения</a>
+                <a href="#calculator" class="nav-item">Калькулятор</a>
+                <a href="#faq" class="nav-item">Вопросы</a>
+                <a href="#location" class="nav-item">Контакты</a>
+            </nav>
+			<button class="theme-toggle" id="themeBtn" onclick="toggleTheme()" title="Переключить тему День/Ночь">🌙</button>
+            <button class="btn btn-primary btn-sm" onclick="openModal('Подбор помещения')">Подобрать офис</button>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="wrapper">
+            <div class="hero-card reveal">
+                <div class="hero-grid-pattern"></div>
+                <div class="hero-content">
+                    <div class="hero-pill">Надежный партнер с 1995 года • Без посредников</div>
+                    <h1>Коммерческая недвижимость нового уровня</h1>
+                    <p>Аренда офисных и торговых площадей от собственника. Прозрачные договоры, современные инженерные системы и профессиональное управление объектами.</p>
+                    <div class="hero-buttons">
+                        <a href="#catalog" class="btn btn-white">Выбрать помещение</a>
+                        <a href="#calculator" class="btn btn-glass">Рассчитать стоимость</a>
+                    </div>
+                </div>
+                <div class="hero-glass-widget">
+                    <div class="widget-row">
+                        <span class="widget-label">Статус фонда</span>
+                        <span class="widget-val text-green">● Свободны 4 объекта</span>
+                    </div>
+                    <div class="widget-row">
+                        <span class="widget-label">Комиссия агента</span>
+                        <span class="widget-val">0 ₽ (Прямой договор)</span>
+                    </div>
+                    <div class="widget-row">
+                        <span class="widget-label">Арендные каникулы</span>
+                        <span class="widget-val">До 30 дней на заезд</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="bento" class="bento-section">
+        <div class="wrapper">
+            <div class="bento-grid reveal">
+                <div class="bento-card glass-panel bento-accent">
+                    <span class="bento-num">30+ лет</span>
+                    <h3>Опыт с 1995 года</h3>
+                    <p>Стабильная работа на рынке нежилой недвижимости и безупречная деловая репутация.</p>
+                </div>
+                <div class="bento-card glass-panel">
+                    <span class="bento-num">0%</span>
+                    <h3>Никаких комиссий</h3>
+                    <p>Сдаем собственные и арендованные площади напрямую без скрытых сборов.</p>
+                </div>
+                <div class="bento-card glass-panel">
+                    <span class="bento-num">24/7</span>
+                    <h3>Доступ и охрана</h3>
+                    <p>Круглосуточный доступ для резидентов, видеонаблюдение и удобная парковка.</p>
+                </div>
+                <div class="bento-card glass-panel">
+                    <span class="bento-num">НДС</span>
+                    <h3>Полный пакет ЭДО</h3>
+                    <p>Официальный договор, прозрачные коммунальные платежи и электронный документооборот.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+        <div class="wrapper">
+            <div class="section-top reveal">
+                <div>
+                    <span class="section-eyebrow">Свободные площади и услуги</span>
+                    <h2>Каталог предложений</h2>
+                </div>
+                <div class="catalog-controls">
+                    <div class="filter-tabs glass-panel">
+                        <button class="tab active" onclick="filterItems('all', this)">Все</button>
+                        <button class="tab" onclick="filterItems('office', this)">Офисы</button>
+                        <button class="tab" onclick="filterItems('retail', this)">Торговые</button>
+                        <button class="tab" onclick="filterItems('manage', this)">Управление</button>
+                    </div>
+                    <div class="search-wrap">
+                        <input type="text" id="searchInput" onkeyup="searchItems()" placeholder="Поиск (например: 45 м²)...">
+                    </div>
+                </div>
+            </div>
+
+            <div class="offers-grid reveal">
+                <div class="offer-card glass-panel" data-cat="office">
+                    <div class="offer-visual bg-blue-1">
+                        <span class="badge-float">Прямая аренда</span>
+                        <div class="visual-icon">🏢</div>
+                        <button class="plan-btn" onclick="openPlan('Офис 45 м² (2 этаж)', '2 кабинета + зона ожидания • 3 окна • Мокрая точка')">📐 Схема плана</button>
+						<button class="compare-btn" onclick="toggleCompare('Офис 45 м²', '45 м²', '2 этаж', '45 000 ₽/мес', 'Кабинетная, парковка')">⚖️ Сравнить</button>
+                    </div>
+                    <div class="offer-body">
+                        <div class="offer-meta">Офис • 45 м² • 2 этаж</div>
+                        <h3>Светлый офис с готовой отделкой</h3>
+                        <p>Кабинетная планировка, система кондиционирования, высокоскоростной интернет и парковочные места.</p>
+                        <div class="offer-footer">
+                            <div class="price-box"><strong>45 000 ₽</strong><span>в месяц (вкл. НДС)</span></div>
+                            <button class="btn btn-primary" onclick="openModal('Бронь просмотра: Офис 45 м²')">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-card glass-panel" data-cat="retail">
+                    <div class="offer-visual bg-blue-2">
+                        <span class="badge-float">Первая линия</span>
+                        <div class="visual-icon">🏪</div>
+                        <button class="plan-btn" onclick="openPlan('Торговое 82 м² (1 этаж)', 'Торговый зал 64 м² + склад 18 м² • Отдельный вход с улицы')">📐 Схема плана</button>
+						<button class="compare-btn" onclick="toggleCompare('Торговое 82 м²', '82 м²', '1 этаж', '98 000 ₽/мес', 'Отдельный вход, витрины')">⚖️ Сравнить</button>
+                    </div>
+                    <div class="offer-body">
+                        <div class="offer-meta">Торговое • 82 м² • 1 этаж</div>
+                        <h3>Помещение с отдельным входом</h3>
+                        <p>Большие витринные окна, место под вывеску на фасаде, высокий трафик. Идеально под магазин или шоурум.</p>
+                        <div class="offer-footer">
+                            <div class="price-box"><strong>98 000 ₽</strong><span>в месяц • каникулы</span></div>
+                            <button class="btn btn-primary" onclick="openModal('Бронь просмотра: Торговое 82 м²')">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-card glass-panel" data-cat="office">
+                    <div class="offer-visual bg-blue-1">
+                        <span class="badge-float">Блок целиком</span>
+                        <div class="visual-icon">🏛️</div>
+                        <button class="plan-btn" onclick="openPlan('Офисный блок 120 м² (3 этаж)', '3 кабинета + переговорная 25 м² + ресепшн + санузел')">📐 Схема плана</button>
+						<button class="compare-btn" onclick="toggleCompare('Блок 120 м²', '120 м²', '3 этаж', '115 000 ₽/мес', '3 кабинета + переговорная')">⚖️ Сравнить</button>
+                    </div>
+                    <div class="offer-body">
+                        <div class="offer-meta">Офисный блок • 120 м² • 3 этаж</div>
+                        <h3>Представительский блок для команды</h3>
+                        <p>Три изолированных кабинета, переговорная комната и зона ресепшн. Прямой договор аренды от собственника.</p>
+                        <div class="offer-footer">
+                            <div class="price-box"><strong>115 000 ₽</strong><span>в месяц (вкл. сервис)</span></div>
+                            <button class="btn btn-primary" onclick="openModal('Бронь просмотра: Блок 120 м²')">Записаться</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="offer-card glass-panel" data-cat="manage">
+                    <div class="offer-visual bg-blue-3">
+                        <span class="badge-float">Для собственников</span>
+                        <div class="visual-icon">🔑</div>
+                    </div>
+                    <div class="offer-body">
+                        <div class="offer-meta">Услуга • Доверительное управление</div>
+                        <h3>Управление коммерческой недвижимостью</h3>
+                        <p>Полный цикл управления вашими объектами: поиск и проверка арендаторов, техобслуживание, юридический и финансовый контроль.</p>
+                        <div class="offer-footer">
+                            <div class="price-box"><strong>Индивидуально</strong><span>опыт работы с 1995 г.</span></div>
+                            <button class="btn btn-primary" onclick="openModal('Консультация по управлению')">Обсудить условия</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="calculator" class="calc-section">
+        <div class="wrapper">
+            <div class="calc-box glass-panel reveal">
+                <div class="calc-left">
+                    <span class="section-eyebrow">Онлайн-расчет</span>
+                    <h2>Калькулятор стоимости аренды</h2>
+                    <p>Выберите нужный метраж и тип помещения, чтобы узнать ориентировочную ставку и экономию на комиссии.</p>
+
+                    <div class="calc-control">
+                        <div class="calc-label-row">
+                            <span>Площадь помещения</span>
+                            <strong id="areaValue">60 м²</strong>
+                        </div>
+                        <input type="range" id="areaSlider" min="20" max="400" step="5" value="60" oninput="updateCalc()">
+                    </div>
+
+                    <div class="calc-control">
+                        <span class="calc-sublabel">Тип помещения:</span>
+                        <div class="calc-types">
+                            <button class="type-btn active" onclick="setCalcType(1000, this)">Офис (1 000 ₽/м²)</button>
+                            <button class="type-btn" onclick="setCalcType(1200, this)">Торговое (1 200 ₽/м²)</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calc-right">
+                    <div class="calc-result-card">
+                        <span class="res-title">Ориентировочная ставка</span>
+                        <div class="res-price" id="totalPrice">60 000 ₽<span>/мес</span></div>
+                        <div class="res-saving">Ваша экономия на комиссии: <strong id="savedPrice">60 000 ₽</strong></div>
+                        <button class="btn btn-white" style="width:100%; justify-content:center; margin-top:20px;" onclick="bookFromCalc()">Зафиксировать ставку</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="faq-section">
+        <div class="wrapper">
+            <div class="section-top reveal">
+                <div>
+                    <span class="section-eyebrow">Полезная информация</span>
+                    <h2>Частые вопросы арендаторов</h2>
+                </div>
+            </div>
+
+            <div class="faq-list reveal">
+                <div class="faq-item glass-panel" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Предоставляете ли вы арендные каникулы при заезде? <span>+</span></div>
+                    <div class="faq-a">Да, мы предоставляем льготный период от 14 до 30 дней на время переезда, сборки мебели и косметической адаптации помещения под ваш бренд.</div>
+                </div>
+                <div class="faq-item glass-panel" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Есть ли комиссия при заключении договора? <span>+</span></div>
+                    <div class="faq-a">Никаких комиссий нет. ООО «Арис» выступает как собственник или управляющая компания — вы подписываете прямой договор без посредников.</div>
+                </div>
+                <div class="faq-item glass-panel" onclick="this.classList.toggle('open')">
+                    <div class="faq-q">Возможен ли круглосуточный доступ в офис 24/7? <span>+</span></div>
+                    <div class="faq-a">Да, для всех арендаторов организован круглосуточный доступ по электронным пропускам, работает охрана и видеонаблюдение.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="location-section">
+        <div class="wrapper">
+            <div class="section-top reveal">
+                <div>
+                    <span class="section-eyebrow">Расположение и документы</span>
+                    <h2>Удобная локация и прозрачность</h2>
+                </div>
+            </div>
+
+            <div class="location-grid reveal">
+                <div class="map-card glass-panel">
+                    <div class="map-frame" id="yandexMapBox"></div>
+<script>
+    const mapDomain = "https://yandex." + "ru";
+    const mapPath = "/map-widget/v1/?ll=37.996100%2C55.643500&z=14";
+    document.getElementById('yandexMapBox').innerHTML = '<iframe src="' + mapDomain + mapPath + '" width="100%" height="100%" frameborder="0" allowfullscreen="true"></iframe>';
+</script>
+                    <div class="map-info">
+                        <div>
+                            <strong>Офисно-деловой комплекс ООО «Арис»</strong>
+                            <p>Удобный выезд на магистраль • Гостевая и резидентская парковка</p>
+                        </div>
+                        <span class="badge-metro">🚇 7 мин пешком</span>
+                    </div>
+                </div>
+
+                <div class="requisites-card glass-panel">
+                    <span class="req-badge">Карточка предприятия</span>
+                    <h3>Официальные реквизиты</h3>
+                    <p class="req-sub">Для проверки контрагента и подготовки договора:</p>
+                    <div class="req-list">
+                        <div class="req-row"><span>Наименование:</span><strong>ООО «Арис»</strong></div>
+                        <div class="req-row"><span>Год основания:</span><strong>1995 год (30+ лет)</strong></div>
+                        <div class="req-row"><span>ИНН / КПП:</span><strong>7700000000 / 770001001</strong></div>
+                        <div class="req-row"><span>ОГРН:</span><strong>1027700000000</strong></div>
+                        <div class="req-row"><span>Налоги:</span><strong>ОСНО (с НДС)</strong></div>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%; justify-content:center; margin-top:18px;" onclick="copyRequisites(this)">📋 Скопировать реквизиты</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer id="footer" class="site-footer">
+        <div class="wrapper">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo-link" style="margin-bottom: 16px;">
+                        <div class="logo-mark">А</div>
+                        <div class="logo-text">
+                            <span class="logo-title">АРИС</span>
+                            <span class="logo-subtitle">недвижимость</span>
+                        </div>
+                    </div>
+                    <p>ООО «Арис» действует с 1995 года. Аренда и управление собственным и арендованным нежилым недвижимым имуществом.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Навигация</h4>
+                    <ul>
+                        <li><a href="#catalog">Каталог площадей</a></li>
+                        <li><a href="#calculator">Калькулятор аренды</a></li>
+                        <li><a href="#faq">Частые вопросы</a></li>
+                        <li><a href="#location">Карта и реквизиты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Условия</h4>
+                    <ul>
+                        <li>Прямой договор с 1995 г.</li>
+                        <li>Без скрытых комиссий</li>
+                        <li>Юридический адрес</li>
+                        <li>Эксплуатация 24/7</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <p>Отдел аренды: Пн–Пт, 09:00–18:00</p>
+                    <p class="contact-highlight">+7 (000) 000-00-00</p>
+                    <p>info@aris-realty.ru</p>
+                    <a href="https://t.me" target="_blank" class="btn btn-primary btn-sm" style="margin-top: 12px;">Telegram @tgshkyotkryl</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 1995–2026 ООО «Арис». Все права защищены.</span>
+                <span>Информация на сайте носит справочный характер и не является публичной офертой.</span>
+            </div>
+        </div>
+    </footer>
+
+    <div id="requestModal" class="modal-backdrop" onclick="if(event.target===this) closeModal()">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal()">×</button>
+            <span class="modal-badge">ООО «Арис»</span>
+            <h3 id="modalTitle">Оставить заявку</h3>
+            <p>Оставьте контакты — специалист свяжется с вами в ближайшее время.</p>
+            <form id="leadForm" onsubmit="handleForm(event)">
+                <div class="form-group">
+                    <label>Ваше имя</label>
+                    <input type="text" required placeholder="Иван Иванов">
+                </div>
+                <div class="form-group">
+                    <label>Телефон или Telegram</label>
+                    <input type="text" required placeholder="+7 (999) 000-00-00">
+                </div>
+                <div class="form-group">
+                    <label>Комментарий</label>
+                    <textarea id="modalComment" rows="2" placeholder="Пожелания по площади"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">Отправить заявку</button>
+            </form>
+            <div id="successMsg" class="success-box" style="display: none;">✓ Заявка принята! Скоро свяжемся с вами.</div>
+        </div>
+    </div>
+
+    <div id="planModal" class="modal-backdrop" onclick="if(event.target===this) closePlan()">
+        <div class="modal-box" style="max-width: 480px;">
+            <button class="modal-close" onclick="closePlan()">×</button>
+            <span class="modal-badge">План помещения</span>
+            <h3 id="planTitle">Офис</h3>
+            <p id="planDesc">Описание</p>
+            <div class="blueprint-box">
+                <svg viewBox="0 0 360 180" fill="none">
+                    <rect x="10" y="10" width="340" height="160" rx="6" stroke="#1E3A8A" stroke-width="3" fill="#EFF6FF"/>
+                    <line x1="180" y1="10" x2="180" y2="120" stroke="#1E3A8A" stroke-width="2"/>
+                    <line x1="10" y1="120" x2="130" y2="120" stroke="#1E3A8A" stroke-width="2"/>
+                    <text x="65" y="70" fill="#1E3A8A" font-size="13" font-weight="700">Кабинет 1</text>
+                    <text x="235" y="85" fill="#1E3A8A" font-size="13" font-weight="700">Основной зал</text>
+                    <text x="45" y="150" fill="#64748B" font-size="11">Вход / Холл</text>
+                </svg>
+            </div>
+            <button class="btn btn-primary" style="width:100%; justify-content:center; margin-top:16px;" onclick="closePlan(); openModal('Запись на просмотр по плану')">Записаться на просмотр</button>
+        </div>
+    </div>
+
+    <canvas id="snowCanvas"></canvas>
+
+    <div class="tg-widget">
+        <div class="tg-card" id="tgCard">
+            <div class="tg-card-header">
+                <div class="tg-avatar">А</div>
+                <div>
+                    <strong>ООО «Арис»</strong>
+                    <span>Онлайн • Отвечаем за 5 мин</span>
+                </div>
+                <button class="tg-close" onclick="document.getElementById('tgCard').classList.remove('open')">×</button>
+            </div>
+            <p class="tg-msg">Здравствуйте! Подсказать по свободным площадям или условиям аренды?</p>
+            <a href="https://t.me" target="_blank" class="tg-action-btn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.35-.49.96-.75 3.78-1.65 6.31-2.74 7.58-3.27 3.61-1.51 4.35-1.77 4.84-1.78.11 0 .35.03.5.16.13.1.17.24.18.34.02.07.02.21 0 .32z"/></svg>
+                Написать @tgshkyotkryl
+            </a>
+        </div>
+        <button class="tg-fab" onclick="document.getElementById('tgCard').classList.toggle('open')" title="Написать в Telegram">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="white"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69.01-.03.01-.14-.07-.2-.08-.06-.19-.04-.27-.02-.12.02-1.96 1.25-5.54 3.69-.52.36-1 .53-1.42.52-.47-.01-1.37-.26-2.03-.48-.82-.27-1.47-.42-1.42-.88.03-.24.35-.49.96-.75 3.78-1.65 6.31-2.74 7.58-3.27 3.61-1.51 4.35-1.77 4.84-1.78.11 0 .35.03.5.16.13.1.17.24.18.34.02.07.02.21 0 .32z"/></svg>
+            <span class="tg-badge">1</span>
+        </button>
+    </div>
+    <script>
+        let currentRate = 1000;
+        function updateCalc() {
+            const area = document.getElementById('areaSlider').value;
+            document.getElementById('areaValue').innerText = area + ' м²';
+            const total = area * currentRate;
+            document.getElementById('totalPrice').innerHTML = total.toLocaleString('ru-RU') + ' ₽<span>/мес</span>';
+            document.getElementById('savedPrice').innerText = total.toLocaleString('ru-RU') + ' ₽';
+        }
+        function setCalcType(rate, btn) {
+            currentRate = rate;
+            document.querySelectorAll('.type-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            updateCalc();
+        }
+        function bookFromCalc() {
+            const area = document.getElementById('areaSlider').value;
+            const price = document.getElementById('totalPrice').innerText;
+            openModal('Расчет: ' + area + ' м²');
+            document.getElementById('modalComment').value = 'Площадь ~' + area + ' м² (' + price + ')';
+        }
+        function filterItems(cat, btn) {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            btn.classList.add('active');
+            document.querySelectorAll('.offer-card').forEach(c => {
+                c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none';
+            });
+            setTimeout(updateShelves, 50);
+        }
+        function searchItems() {
+            const q = document.getElementById('searchInput').value.toLowerCase();
+            document.querySelectorAll('.offer-card').forEach(c => {
+                c.style.display = c.innerText.toLowerCase().includes(q) ? 'flex' : 'none';
+            });
+            setTimeout(updateShelves, 50);
+        }
+        function copyRequisites(btn) {
+            navigator.clipboard.writeText("ООО «Арис» | ИНН 7700000000 | КПП 770001001 | ОГРН 1027700000000 | С 1995 г.");
+            const old = btn.innerText;
+            btn.innerText = "✓ Реквизиты скопированы!";
+            btn.style.background = "#10B981";
+            setTimeout(() => { btn.innerText = old; btn.style.background = ""; }, 2500);
+        }
+        function openModal(title) {
+            document.getElementById('modalTitle').innerText = title;
+            document.getElementById('leadForm').style.display = 'flex';
+            document.getElementById('successMsg').style.display = 'none';
+            document.getElementById('requestModal').classList.add('open');
+        }
+        function closeModal() { document.getElementById('requestModal').classList.remove('open'); }
+        function openPlan(title, desc) {
+            document.getElementById('planTitle').innerText = title;
+            document.getElementById('planDesc').innerText = desc;
+            document.getElementById('planModal').classList.add('open');
+        }
+        function closePlan() { document.getElementById('planModal').classList.remove('open'); }
+        function handleForm(e) {
+            e.preventDefault();
+            document.getElementById('leadForm').style.display = 'none';
+            document.getElementById('successMsg').style.display = 'block';
+            setTimeout(closeModal, 2500);
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    setTimeout(updateShelves, 300);
+                }
+            });
+        }, { threshold: 0.1 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+                /* ФИЗИКА СНЕГА С ПРИВЯЗКОЙ К КАРТОЧКАМ (НЕ ПРОПАДАЕТ ПРИ ПРОКРУТКЕ) */
+        const canvas = document.getElementById('snowCanvas');
+        const ctx = canvas.getContext('2d');
+        let W, H, flakes = [], cardElements = [];
+        const mouse = { x: -1000, y: -1000 };
+
+        function resizeSnow() {
+            W = canvas.width = window.innerWidth;
+            H = canvas.height = window.innerHeight;
+            initCards();
+        }
+
+        // Привязываем данные сугроба прямо к каждому HTML-элементу карточки
+        function initCards() {
+            cardElements = Array.from(document.querySelectorAll('.hero-card, .bento-card, .offer-card, .calc-box, .faq-item, .map-card, .requisites-card'));
+            cardElements.forEach(el => {
+                const widthPx = Math.round(el.offsetWidth);
+                const len = Math.ceil(widthPx / 4) + 1;
+                if (!el.snowData || el.snowData.len !== len) {
+                    el.snowData = {
+                        widthPx: widthPx,
+                        len: len,
+                        radius: parseFloat(getComputedStyle(el).borderTopLeftRadius) || 20,
+                        heights: new Array(len).fill(0)
+                    };
+                }
+            });
+        }
+
+        window.addEventListener('mousemove', e => {
+            mouse.x = e.clientX;
+            mouse.y = e.clientY;
+            cardElements.forEach(el => {
+                const s = el.snowData;
+                if (!s) return;
+                const r = el.getBoundingClientRect();
+                if (Math.abs(mouse.y - r.top) < 32 && mouse.x >= r.left && mouse.x <= r.right) {
+                    const centerIdx = Math.floor((mouse.x - r.left) / 4);
+                    for (let i = Math.max(0, centerIdx - 7); i <= Math.min(s.len - 1, centerIdx + 7); i++) {
+                        if (s.heights[i] > 0.5) {
+                            s.heights[i] = Math.max(0, s.heights[i] - 3);
+                            if (Math.random() > 0.5) {
+                                flakes.push({
+                                    x: Math.min(r.right, r.left + i * 4),
+                                    y: r.top - s.heights[i],
+                                    r: 2,
+                                    speedY: 1.1,
+                                    speedX: (Math.random() - 0.5) * 3.5,
+                                    opacity: 0.9,
+                                    temp: true
+                                });
+                            }
+                        }
+                    }
+                }
+            });
+        });
+
+        window.addEventListener('resize', resizeSnow);
+        resizeSnow();
+
+        for (let i = 0; i < 110; i++) {
+            flakes.push({
+                x: Math.random() * W,
+                y: Math.random() * H,
+                r: Math.random() * 2.6 + 1.4,
+                speedY: Math.random() * 0.45 + 0.25,
+                speedX: (Math.random() - 0.5) * 0.4,
+                opacity: Math.random() * 0.55 + 0.45
+            });
+        }
+
+        function getCornerDrop(s, xPos) {
+            const xL = xPos;
+            const xR = s.widthPx - xPos;
+            const r = s.radius;
+            if (xL < r) return r - Math.sqrt(Math.max(0, r * r - (r - xL) * (r - xL)));
+            if (xR < r) return r - Math.sqrt(Math.max(0, r * r - (r - xR) * (r - xR)));
+            return 0;
+        }
+
+        function drawSnow() {
+            ctx.clearRect(0, 0, W, H);
+
+            // Собираем актуальные координаты карточек в каждом кадре (60 FPS)
+            const activeShelves = [];
+            cardElements.forEach(el => {
+                const s = el.snowData;
+                if (!s || el.offsetParent === null) return; // Пропускаем скрытые фильтром карточки
+                const r = el.getBoundingClientRect();
+                const leftPx = Math.round(r.left);
+                const topPx = r.top;
+
+                if (topPx > -30 && topPx < H + 30) {
+                    activeShelves.push({ s, leftPx, topPx });
+
+                    if (s.heights.some(h => h > 0.2)) {
+                        ctx.fillStyle = 'rgba(255, 255, 255, 0.96)';
+                        ctx.shadowColor = 'rgba(30, 58, 138, 0.14)';
+                        ctx.shadowBlur = 6;
+                        ctx.beginPath();
+                        ctx.moveTo(leftPx, topPx + getCornerDrop(s, 0) + 1);
+
+                        for (let i = 0; i < s.len; i++) {
+                            const xPos = Math.min(s.widthPx, i * 4);
+                            const drop = getCornerDrop(s, xPos);
+                            const fade = Math.min(1, Math.min(xPos, s.widthPx - xPos) / (s.radius * 0.4));
+                            ctx.lineTo(leftPx + xPos, topPx + drop - s.heights[i] * fade);
+                        }
+
+                        for (let i = s.len - 1; i >= 0; i--) {
+                            const xPos = Math.min(s.widthPx, i * 4);
+                            ctx.lineTo(leftPx + xPos, topPx + getCornerDrop(s, xPos) + 1.5);
+                        }
+
+                        ctx.closePath();
+                        ctx.fill();
+                        ctx.shadowBlur = 0;
+                    }
+                }
+            });
+
+            // Обновляем и рисуем падающие снежинки
+            for (let k = flakes.length - 1; k >= 0; k--) {
+                const f = flakes[k];
+                const dx = f.x - mouse.x, dy = f.y - mouse.y, dist = Math.hypot(dx, dy);
+                if (dist < 55) { f.x += (dx / dist) * 2.2; f.y += (dy / dist) * 1.4; }
+                f.y += f.speedY;
+                f.x += f.speedX + Math.sin(f.y * 0.02) * 0.25;
+
+                let landed = false;
+                for (let item of activeShelves) {
+                    const { s, leftPx, topPx } = item;
+                    if (f.x >= leftPx && f.x <= leftPx + s.widthPx) {
+                        const xPos = f.x - leftPx;
+                        const idx = Math.min(s.len - 1, Math.floor(xPos / 4));
+                        const surf = topPx + getCornerDrop(s, xPos);
+                        if (f.y >= surf - s.heights[idx] && f.y <= surf + 6) {
+                            const edgeDist = Math.min(xPos, s.widthPx - xPos);
+                            if (edgeDist < s.radius * 0.5) {
+                                f.x += (xPos < s.radius) ? -1.4 : 1.4;
+                                f.y += 1.2;
+                            } else {
+                                if (s.heights[idx] < 13) {
+                                    s.heights[idx] += 0.35;
+                                    if (idx > 0) s.heights[idx - 1] = Math.max(s.heights[idx - 1], s.heights[idx] * 0.88);
+                                    if (idx < s.len - 1) s.heights[idx + 1] = Math.max(s.heights[idx + 1], s.heights[idx] * 0.88);
+                                }
+                                landed = true;
+                            }
+                            break;
+                        }
+                    }
+                }
+
+                if (landed || f.y > H || f.x < 0 || f.x > W) {
+                    if (f.temp) flakes.splice(k, 1);
+                    else { f.y = -10; f.x = Math.random() * W; }
+                    continue;
+                }
+
+                ctx.beginPath();
+                ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${f.opacity})`;
+                ctx.fill();
+            }
+            requestAnimationFrame(drawSnow);
+        }
+        drawSnow();
+    </script>
+	    <!-- РОБОТ-ПОМОЩНИК АРИС -->
+    <div class="aris-widget">
+        <div class="aris-chat glass-panel" id="arisChat">
+            <div class="aris-chat-head">
+                <div class="aris-mini-icon">🤖</div>
+                <div>
+                    <strong>Арис • Помощник по аренде</strong>
+                    <span>Подберу помещение за 15 секунд</span>
+                </div>
+                <button class="aris-close" onclick="toggleAris()">×</button>
+            </div>
+            <div class="aris-body" id="arisBody">
+                <div class="aris-bubble">Привет! Я Арис 👋 Подскажите, какая площадь или задача вам интересна?</div>
+                <div class="aris-options">
+                    <button onclick="arisAnswer('office')">🏢 Небольшой офис (до 50 м²)</button>
+                    <button onclick="arisAnswer('block')">🏛️ Просторный блок для команды (100+ м²)</button>
+                    <button onclick="arisAnswer('retail')">🏪 Торговое помещение (1 этаж)</button>
+                    <button onclick="arisAnswer('manage')">🔑 Отдать объект в управление</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="aris-bot" onclick="toggleAris()" title="Нажми, чтобы спросить Ариса">
+            <div class="aris-speech" id="arisSpeech">Помочь с выбором? ✨</div>
+            <svg class="aris-svg" width="84" height="96" viewBox="0 0 100 115" fill="none" xmlns="http://w3.org">
+                <defs>
+                    <radialGradient id="bodyGrad" cx="35%" cy="25%" r="75%">
+                        <stop offset="0%" stop-color="#FFFFFF"/>
+                        <stop offset="65%" stop-color="#F1F5F9"/>
+                        <stop offset="100%" stop-color="#CBD5E1"/>
+                    </radialGradient>
+                    <linearGradient id="visorGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#0F172A"/>
+                        <stop offset="100%" stop-color="#1E293B"/>
+                    </linearGradient>
+                    <filter id="eyeGlow" x="-30%" y="-30%" width="160%" height="160%">
+                        <feGaussianBlur stdDeviation="2.2" result="blur"/>
+                        <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                    </filter>
+                </defs>
+                <ellipse cx="50" cy="108" rx="22" ry="4" fill="#1E3A8A" fill-opacity="0.18"/>
+                <path d="M18 58 C12 65, 13 82, 21 88 C24 82, 23 66, 18 58 Z" fill="url(#bodyGrad)" stroke="#E2E8F0" stroke-width="1"/>
+                <path d="M82 58 C88 65, 87 82, 79 88 C76 82, 77 66, 82 58 Z" fill="url(#bodyGrad)" stroke="#E2E8F0" stroke-width="1"/>
+                <path d="M26 52 C26 48, 74 48, 74 52 C74 82, 62 98, 50 98 C38 98, 26 82, 26 52 Z" fill="url(#bodyGrad)" stroke="#FFFFFF" stroke-width="1.5"/>
+                <circle cx="50" cy="64" r="3" fill="#38BDF8" filter="url(#eyeGlow)"/>
+                <ellipse cx="50" cy="30" rx="25" ry="20" fill="url(#bodyGrad)" stroke="#FFFFFF" stroke-width="1.5"/>
+                <rect x="31" y="20" width="38" height="20" rx="10" fill="url(#visorGrad)"/>
+                <g filter="url(#eyeGlow)">
+                    <path d="M37 30 Q41 25 45 30" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" fill="none"/>
+                    <path d="M55 30 Q59 25 63 30" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" fill="none"/>
+                </g>
+            </svg>
+        </div>
+    </div>
+
+    <script>
+        /* 1. ПОМОЩНИК АРИС */
+        function toggleAris() {
+            const chat = document.getElementById('arisChat');
+            const speech = document.getElementById('arisSpeech');
+            chat.classList.toggle('open');
+            if (chat.classList.contains('open')) speech.style.display = 'none';
+        }
+
+        function arisAnswer(choice) {
+            const body = document.getElementById('arisBody');
+            let reply = '', btnText = '', action = '';
+
+            if (choice === 'office') {
+                reply = 'Отличный вариант! У нас есть <b>светлый офис 45 м²</b> на 2 этаже с готовой отделкой за <b>45 000 ₽/мес</b> (включая НДС и парковку).';
+                btnText = 'Посмотреть этот офис';
+                action = "document.getElementById('catalog').scrollIntoView(); filterItems('office', document.querySelectorAll('.tab')[1]); toggleAris();";
+            } else if (choice === 'block') {
+                reply = 'Для команды идеально подойдет <b>представительский блок 120 м²</b> (3 кабинета + переговорная + ресепшн) за <b>115 000 ₽/мес</b>.';
+                btnText = 'Перейти к блоку 120 м²';
+                action = "document.getElementById('catalog').scrollIntoView(); filterItems('office', document.querySelectorAll('.tab')[1]); toggleAris();";
+            } else if (choice === 'retail') {
+                reply = 'Рекомендую <b>помещение 82 м² на 1 этаже</b> с отдельным входом, витринами и арендными каникулами до 30 дней.';
+                btnText = 'Смотреть торговые площади';
+                action = "document.getElementById('catalog').scrollIntoView(); filterItems('retail', document.querySelectorAll('.tab')[2]); toggleAris();";
+            } else {
+                reply = 'ООО «Арис» берет объекты в полное доверительное управление с 1995 года: поиск арендаторов, контроль платежей и техобслуживание.';
+                btnText = 'Оставить заявку на управление';
+                action = "toggleAris(); openModal('Консультация по управлению объектом');";
+            }
+
+            body.innerHTML = `
+                <div class="aris-bubble">${reply}</div>
+                <div class="aris-options">
+                    <button class="aris-cta" onclick="${action}">${btnText} →</button>
+                    <button onclick="resetAris()">← Выбрать другой вариант</button>
+                </div>
+            `;
+        }
+
+        function resetAris() {
+            document.getElementById('arisBody').innerHTML = `
+                <div class="aris-bubble">Чем еще могу помочь? Выберите подходящий вариант:</div>
+                <div class="aris-options">
+                    <button onclick="arisAnswer('office')">🏢 Небольшой офис (до 50 м²)</button>
+                    <button onclick="arisAnswer('block')">🏛️ Просторный блок для команды (100+ м²)</button>
+                    <button onclick="arisAnswer('retail')">🏪 Торговое помещение (1 этаж)</button>
+                    <button onclick="arisAnswer('manage')">🔑 Отдать объект в управление</button>
+                </div>
+            `;
+        }
+
+        /* 2. ПОЛОСА ПРОГРЕССА ПРОКРУТКИ */
+        window.addEventListener('scroll', () => {
+            const winScroll = document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const bar = document.getElementById('scrollProgress');
+            if (bar && height > 0) bar.style.width = ((winScroll / height) * 100) + '%';
+        });
+
+        /* 3. 3D-НАКЛОН КАРТОЧЕК (TILT-ЭФФЕКТ) */
+        document.querySelectorAll('.bento-card, .offer-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const r = card.getBoundingClientRect();
+                const x = (e.clientX - r.left) / r.width - 0.5;
+                const y = (e.clientY - r.top) / r.height - 0.5;
+                card.style.transform = `perspective(900px) rotateY(${x * 5}deg) rotateX(${-y * 5}deg) translateY(-4px)`;
+            });
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = '';
+            });
+        });
+    </script>
+	    <!-- НИЖНЯЯ ШТОРКА СРАВНЕНИЯ ПОМЕЩЕНИЙ -->
+    <div class="compare-drawer glass-panel" id="compareDrawer">
+        <div class="wrapper compare-inner">
+            <div class="compare-header">
+                <strong>⚖️ Сравнение выбранных помещений (<span id="compareCount">0</span>/3)</strong>
+                <button class="compare-clear" onclick="clearCompare()">Очистить ✕</button>
+            </div>
+            <div class="compare-grid" id="compareGrid"></div>
+        </div>
+    </div>
+
+    <script>
+        /* 1. ПЕРЕКЛЮЧАТЕЛЬ ТЕМЫ ДЕНЬ / НОЧЬ */
+        function toggleTheme() {
+            document.body.classList.toggle('dark-theme');
+            const isDark = document.body.classList.contains('dark-theme');
+            document.getElementById('themeBtn').innerText = isDark ? '☀️' : '🌙';
+            localStorage.setItem('arisTheme', isDark ? 'dark' : 'light');
+        }
+        if (localStorage.getItem('arisTheme') === 'dark') {
+            document.body.classList.add('dark-theme');
+            const btn = document.getElementById('themeBtn');
+            if (btn) btn.innerText = '☀️';
+        }
+
+        /* 2. СВЕТОВОЙ БЛИК ЗА КУРСОРОМ НА СТЕКЛЯННЫХ КАРТОЧКАХ (SPOTLIGHT) */
+        document.querySelectorAll('.bento-card, .offer-card, .calc-box').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const r = card.getBoundingClientRect();
+                card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+                card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+            });
+        });
+
+        /* 3. БЕГУЩИЕ ЦИФРЫ В BENTO-СЕТКЕ */
+        let countersDone = false;
+        const countObserver = new IntersectionObserver(entries => {
+            if (entries[0].isIntersecting && !countersDone) {
+                countersDone = true;
+                document.querySelectorAll('.bento-num').forEach(el => {
+                    const txt = el.innerText;
+                    const match = txt.match(/\d+/);
+                    if (match) {
+                        const target = parseInt(match[0]);
+                        if (target > 0) {
+                            let cur = 0;
+                            const step = Math.max(1, Math.ceil(target / 25));
+                            const timer = setInterval(() => {
+                                cur += step;
+                                if (cur >= target) { cur = target; clearInterval(timer); }
+                                el.innerText = txt.replace(target, cur);
+                            }, 35);
+                        }
+                    }
+                });
+            }
+        }, { threshold: 0.3 });
+        const bentoSec = document.getElementById('bento');
+        if (bentoSec) countObserver.observe(bentoSec);
+
+        /* 4. СРАВНЕНИЕ ПОМЕЩЕНИЙ В 1 КЛИК */
+        let compareList = [];
+        function toggleCompare(name, area, floor, price, features) {
+            const idx = compareList.findIndex(item => item.name === name);
+            if (idx > -1) {
+                compareList.splice(idx, 1);
+            } else {
+                if (compareList.length >= 3) compareList.shift();
+                compareList.push({ name, area, floor, price, features });
+            }
+            renderCompare();
+        }
+        function clearCompare() {
+            compareList = [];
+            renderCompare();
+        }
+        function renderCompare() {
+            const drawer = document.getElementById('compareDrawer');
+            const grid = document.getElementById('compareGrid');
+            document.getElementById('compareCount').innerText = compareList.length;
+            if (compareList.length === 0) {
+                drawer.classList.remove('open');
+                return;
+            }
+            drawer.classList.add('open');
+            grid.innerHTML = compareList.map(item => `
+                <div class="compare-item">
+                    <h4>${item.name}</h4>
+                    <div>Площадь: <b>${item.area}</b> • ${item.floor}</div>
+                    <div>Ставка: <b>${item.price}</b></div>
+                    <div class="comp-feat">${item.features}</div>
+                    <button class="btn btn-primary btn-sm" style="margin-top:8px; width:100%; justify-content:center;" onclick="openModal('Бронь: ${item.name}')">Выбрать</button>
+                </div>
+            `).join('');
+        }
+    </script>
+</body>
+</html>
